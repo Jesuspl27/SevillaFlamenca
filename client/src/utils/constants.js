@@ -1,0 +1,2 @@
+// [ESQUELETO] client/src/utils/constants.js
+// ORDER_STATUS, ORDER_STATUS_LABELS, ROLES, COUNTRIES, SORT_OPTIONS, SIZES (34-52 y Unica).

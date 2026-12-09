@@ -1,0 +1,16 @@
+{
+  "name": "sevilla-flamenca",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Tienda online de moda flamenca - Proyecto Final Fullstack",
+  "scripts": {
+    "postinstall": "npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n server,client -c red,yellow \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "seed": "npm run db:seed --prefix server",
+    "seed:reset": "npm run db:reset --prefix server",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

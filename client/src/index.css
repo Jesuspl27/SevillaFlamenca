@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-crema font-sans text-tinta antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+  /* Foco visible para accesibilidad por teclado */
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-oro;
+  }
+}
+
+@layer components {
+  /* Patron de lunares: fondo decorativo y marcador de imagen ausente */
+  .bg-lunares {
+    background-color: #b3122b;
+    background-image: radial-gradient(#fbf4e6 22%, transparent 24%);
+    background-size: 28px 28px;
+  }
+}
