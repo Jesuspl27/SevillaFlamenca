@@ -1,3 +1,5 @@
-// [ESQUELETO] client/src/services/cart.service.js
-// Llamadas a la API de cart: preview(items).
-// Usa siempre services/api.js (nada de fetch en componentes).
+// Llamadas a la API del carrito.
+import { api } from './api.js';
+
+// items: [{ variantId, quantity }] -> { items, subtotalCents, shippingByCountry }
+export const preview = (items) => api.post('/cart/preview', { items });

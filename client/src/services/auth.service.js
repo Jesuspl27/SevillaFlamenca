@@ -1,3 +1,5 @@
-// [ESQUELETO] client/src/services/auth.service.js
-// Llamadas a la API de auth: register, login.
-// Usa siempre services/api.js (nada de fetch en componentes).
+// Llamadas a la API de autenticación. Ambas devuelven { user, token }.
+import { api } from './api.js';
+
+export const register = (data) => api.post('/auth/register', data);
+export const login = (data) => api.post('/auth/login', data);

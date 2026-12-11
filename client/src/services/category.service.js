@@ -1,3 +1,4 @@
-// [ESQUELETO] client/src/services/category.service.js
-// Llamadas a la API de category: list.
-// Usa siempre services/api.js (nada de fetch en componentes).
+// Llamadas a la API de categorías.
+import { api } from './api.js';
+
+export const list = () => api.get('/categories').then((r) => r.categories);

@@ -1,3 +1,8 @@
-// [ESQUELETO] server/src/controllers/category.controller.js
-// Capa HTTP de category: list: llama a category.repository directamente (no hay logica de negocio).
-// Sin logica de negocio ni SQL. Envuelto con asyncHandler.
+// Capa HTTP de categorías. Sin lógica de negocio: solo lectura, así que llama
+// directamente al repository (no hace falta un service).
+import * as categoryRepository from '../repositories/category.repository.js';
+import { asyncHandler } from '../utils/asyncHandler.js';
+
+export const list = asyncHandler(async (req, res) => {
+  res.json({ categories: categoryRepository.findAll() });
+});
