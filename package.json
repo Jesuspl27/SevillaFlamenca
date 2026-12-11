@@ -4,7 +4,11 @@
   "version": "1.0.0",
   "description": "Tienda online de moda flamenca - Proyecto Final Fullstack",
   "scripts": {
+<<<<<<< Updated upstream
     "postinstall": "npm install --prefix server && npm install --prefix client",
+=======
+    "postinstall": "node scripts/setup-env.js",
+>>>>>>> Stashed changes
     "dev": "concurrently -n server,client -c red,yellow \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
     "seed": "npm run db:seed --prefix server",
     "seed:reset": "npm run db:reset --prefix server",
