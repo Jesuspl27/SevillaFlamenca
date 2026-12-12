@@ -1,3 +1,9 @@
-// [ESQUELETO] server/src/routes/category.routes.js
-// Define las rutas de category y sus middlewares.
-// GET / (publica).
+// /api/categories (pública)
+import { Router } from 'express';
+import * as categoryController from '../controllers/category.controller.js';
+
+const router = Router();
+
+router.get('/', categoryController.list);
+
+export default router;
