@@ -36,12 +36,12 @@ const UNICA = (stock) => ({ Única: stock });
 
 // `slug` coincide con el nombre del archivo en client/public/images/products/<slug>.jpg
 const PRODUCTS = [
-  { slug: 'traje-triana', cat: 'trajes-de-flamenca', name: 'Traje Triana', price: 18900, color: 'Rojo', desc: 'Traje de flamenca rojo con lunares blancos y tres volantes. Tejido ligero ideal para la feria.', sizes: TALLAS_TRAJE([2, 4, 5, 4, 3, 1]) },
-  { slug: 'traje-macarena', cat: 'trajes-de-flamenca', name: 'Traje Macarena', price: 21500, color: 'Verde esmeralda', desc: 'Traje verde esmeralda con mangas de volante y espalda abierta.', sizes: TALLAS_TRAJE([1, 3, 4, 3, 2, 0]) },
-  { slug: 'traje-rocio', cat: 'trajes-de-flamenca', name: 'Traje Rocío', price: 17500, color: 'Azul marino', desc: 'Azul marino con lunares blancos, cuerpo ajustado y falda de vuelo.', sizes: TALLAS_TRAJE([0, 2, 3, 3, 2, 1]) },
-  { slug: 'traje-alegria', cat: 'trajes-de-flamenca', name: 'Traje Alegría', price: 19900, color: 'Amarillo albero', desc: 'Color albero con volantes escalonados y detalles en encaje.', sizes: TALLAS_TRAJE([2, 2, 3, 2, 1, 1]) },
-  { slug: 'traje-feria', cat: 'trajes-de-flamenca', name: 'Traje Feria', price: 22900, color: 'Fucsia', desc: 'Fucsia intenso con falda de cola y mangas de farol.', sizes: TALLAS_TRAJE([1, 2, 2, 2, 2, 0]) },
-  { slug: 'traje-giralda', cat: 'trajes-de-flamenca', name: 'Traje Giralda', price: 24900, color: 'Blanco', desc: 'Blanco roto con encaje y bordados, pensado para romería.', sizes: TALLAS_TRAJE([0, 1, 2, 2, 1, 1]) },
+  { slug: 'Vestido-Albahaca', cat: 'trajes-de-flamenca', name: 'Traje Albahaca', price: 18900, color: 'Rojo', desc: 'Traje de flamenca rojo con lunares blancos y tres volantes. Tejido ligero ideal para la feria.', sizes: TALLAS_TRAJE([2, 4, 5, 4, 3, 1]) },
+  { slug: 'Vestido-Azahar', cat: 'trajes-de-flamenca', name: 'Traje Azahar', price: 21500, color: 'Verde esmeralda', desc: 'Traje verde esmeralda con mangas de volante y espalda abierta.', sizes: TALLAS_TRAJE([1, 3, 4, 3, 2, 0]) },
+  { slug: 'Vestido-BataRocio', cat: 'trajes-de-flamenca', name: 'Traje Bata Rocío', price: 17500, color: 'Azul marino', desc: 'Azul marino con lunares blancos, cuerpo ajustado y falda de vuelo.', sizes: TALLAS_TRAJE([0, 2, 3, 3, 2, 1]) },
+  { slug: 'Vestido-Candela', cat: 'trajes-de-flamenca', name: 'Traje Candela', price: 19900, color: 'Amarillo albero', desc: 'Color albero con volantes escalonados y detalles en encaje.', sizes: TALLAS_TRAJE([2, 2, 3, 2, 1, 1]) },
+  { slug: 'Vestido-Buleria', cat: 'trajes-de-flamenca', name: 'Traje Bulería', price: 22900, color: 'Fucsia', desc: 'Fucsia intenso con falda de cola y mangas de farol.', sizes: TALLAS_TRAJE([1, 2, 2, 2, 2, 0]) },
+  { slug: 'Vestido-CarmenDoble', cat: 'trajes-de-flamenca', name: 'Traje Carmen Doble', price: 24900, color: 'Blanco', desc: 'Blanco roto con encaje y bordados, pensado para romería.', sizes: TALLAS_TRAJE([0, 1, 2, 2, 1, 1]) },
   { slug: 'manton-alhambra', cat: 'mantones-y-chales', name: 'Mantón de Manila Alhambra', price: 12900, color: 'Rojo', desc: 'Mantón de seda con bordados florales y flecos largos.', sizes: UNICA(6) },
   { slug: 'manton-sevilla', cat: 'mantones-y-chales', name: 'Mantón Sevilla', price: 9900, color: 'Negro', desc: 'Mantón negro con flecos, clásico y versátil.', sizes: UNICA(8) },
   { slug: 'manton-granada', cat: 'mantones-y-chales', name: 'Mantón Granada', price: 13900, color: 'Crudo', desc: 'Mantón crudo con bordado a juego y flecos.', sizes: UNICA(4) },
@@ -55,24 +55,24 @@ const PRODUCTS = [
 
 // Pedidos de ejemplo (usan slug + talla). Los totales se calculan en el seed igual que en el checkout.
 const ORDERS = [
-  { buyer: 'buyer1', status: 'entregada', date: '2026-11-02 10:15:00', country: 'ES', city: 'Sevilla', zip: '41001', address: 'Calle Sierpes 12', items: [['traje-triana', '38', 1], ['pendientes-aro', 'Única', 1]] },
+  { buyer: 'buyer1', status: 'entregada', date: '2026-11-02 10:15:00', country: 'ES', city: 'Sevilla', zip: '41001', address: 'Calle Sierpes 12', items: [['Vestido-Albahaca', '38', 1], ['pendientes-aro', 'Única', 1]] },
   { buyer: 'buyer2', status: 'enviada', date: '2026-11-20 18:40:00', country: 'PT', city: 'Lisboa', zip: '1000-001', address: 'Rua Augusta 45', items: [['manton-alhambra', 'Única', 1], ['flor-gitana', 'Única', 1]] },
-  { buyer: 'buyer1', status: 'pendiente', date: '2026-12-01 09:05:00', country: 'ES', city: 'Sevilla', zip: '41001', address: 'Calle Sierpes 12', items: [['traje-rocio', '40', 1]] },
-  { buyer: 'buyer2', status: 'entregada', date: '2026-10-15 12:30:00', country: 'ES', city: 'Cádiz', zip: '11001', address: 'Plaza de España 3', items: [['traje-macarena', '36', 1], ['peineta-carey', 'Única', 1]] },
+  { buyer: 'buyer1', status: 'pendiente', date: '2026-12-01 09:05:00', country: 'ES', city: 'Sevilla', zip: '41001', address: 'Calle Sierpes 12', items: [['Vestido-Candela', '40', 1]] },
+  { buyer: 'buyer2', status: 'entregada', date: '2026-10-15 12:30:00', country: 'ES', city: 'Cádiz', zip: '11001', address: 'Plaza de España 3', items: [['Vestido-Azahar', '36', 1], ['peineta-carey', 'Única', 1]] },
 ];
 
 // Reseñas: solo de quien compró el producto (coherente con la regla de negocio).
 const REVIEWS = [
-  ['buyer1', 'traje-triana', 5, 'Precioso, el tejido cae muy bien y la talla es exacta.'],
+  ['buyer1', 'Vestido-Buleria', 5, 'Precioso, el tejido cae muy bien y la talla es exacta.'],
   ['buyer1', 'pendientes-aro', 4, 'Ligeros y bonitos.'],
-  ['buyer2', 'traje-macarena', 5, 'El verde es aún más bonito en persona.'],
+  ['buyer2', 'Vestido-Candela', 5, 'El verde es aún más bonito en persona.'],
   ['buyer2', 'peineta-carey', 4, 'Buena calidad por el precio.'],
   ['buyer2', 'manton-alhambra', 5, 'Bordado impecable.'],
 ];
 
 const FAVORITES = [
-  ['buyer1', 'traje-macarena'], ['buyer1', 'manton-sevilla'], ['buyer1', 'abanico-varillas'],
-  ['buyer2', 'traje-triana'], ['buyer2', 'traje-giralda'],
+  ['buyer1', 'Vestido-Albahaca'], ['buyer1', 'manton-sevilla'], ['buyer1', 'abanico-varillas'],
+  ['buyer2', 'Vestido-Buleria'], ['buyer2', 'Vestido-CarmenDoble'],
 ];
 
 // ------------------------------------------------------------------ siembra
